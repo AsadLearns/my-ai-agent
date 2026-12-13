@@ -1,6 +1,6 @@
 # Custom System AI Agent
 
-A custom, Siri-like AI assistant for Windows with full system access: file management, app/URL launching, terminal command execution (with safety confirmation), system monitoring, and persistent memory.
+A custom, personalised AI assistant for Windows with full system access: file management, app/URL launching, terminal command execution (with safety confirmation), system monitoring, and persistent memory.
 
 ## Setup
 
